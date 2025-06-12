@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REACT BASIC </title>
+</head>
+<body>
+     <div id="root"></div>
+     
+     
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+ <script>
+        const result = React.createElement("h1",{}, "hi how are you");
+        const h2 = React.createElement("h2", {}, "hii how are you");
+        const h3 = React.createElement("h3", {}, "hii how are you");
+        const h4  = React.createElement("h4", {}, "hii how are you");
+        const h5 = React.createElement("h5", {}, "hii how are you");
+        const h6 = React.createElement("h6", {}, "hii how are you");
+        
+        const img = React.createElement("img", {src:"demon_slayer_zenitsu_agatsuma_with_background_of_green_and_black_abstract_4k_hd_anime.jpg"});
+           
+
+        const table = React.createElement("table", {border:"2px"},
+            React.createElement("thead", {},
+                React.createElement("tr", {},
+                    React.createElement("td" ,{}, "ID"),
+                    React.createElement("td" ,{}, "Name"),
+                    React.createElement("td" ,{}, "Contact")
+                )
+            ),
+             React.createElement("tbody", {},
+                React.createElement("tr", {},
+                    React.createElement("td" ,{}, "1"),
+                    React.createElement("td" ,{}, "Aditya"),
+                    React.createElement("td" ,{}, "1234567890")
+                )
+            )
+        )
+   
+    const form = React.createElement("form", {}, 
+
+            React.createElement("label", {for:"name"}, "Enter Name"),
+            React.createElement("input", {type:"text", placeholder:"Name", id:"name"}),
+            React.createElement("button", {type:"submit"}, "submit")
+        )
+
+
+
+        const targetDiv = document.getElementById("root");
+        const seperateroot = ReactDOM.createRoot(targetDiv);
+        const target = React.createElement("div", {}, [result, h2, h3, h4, h5, h6, img, table, form ])
+        seperateroot.render(target);
+          
+
+      </script>
+</body>
+</html>
