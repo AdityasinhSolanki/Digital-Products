@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Product Opportunities 2026 — Complete Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #0d0d0d;
+    --ink2: #3a3a3a;
+    --ink3: #6b6b6b;
+    --bg: #f5f2eb;
+    --bg2: #edeae1;
+    --bg3: #e4e0d6;
+    --white: #ffffff;
+    --c1: #1a1a2e;   /* deep navy */
+    --c1l: #e8e8f5;
+    --c2: #16423c;   /* deep teal */
+    --c2l: #e0efed;
+    --c3: #4a1628;   /* deep rose */
+    --c3l: #f5e8ec;
+    --c4: #2d3a1e;   /* deep olive */
+    --c4l: #e8f0e0;
+    --c5: #3d2a0a;   /* deep amber */
+    --c5l: #f5eddc;
+    --accent: #c84b11;
+    --border: rgba(13,13,13,0.12);
+    --border2: rgba(13,13,13,0.07);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── LAYOUT ── */
+  .page { max-width: 960px; margin: 0 auto; padding: 0 32px; }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--c1);
+    color: #fff;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 80px 32px 72px;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-badge {
+    display: inline-block;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.55);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 5px 12px;
+    border-radius: 2px;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: #fff;
+    margin-bottom: 20px;
+  }
+  .hero h1 span { color: #f4a261; }
+  .hero p {
+    font-size: 17px;
+    color: rgba(255,255,255,0.65);
+    max-width: 560px;
+    line-height: 1.65;
+    font-weight: 300;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1px;
+    background: rgba(255,255,255,0.1);
+    margin-top: 56px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-stat {
+    background: rgba(255,255,255,0.04);
+    padding: 20px 24px;
+    backdrop-filter: blur(4px);
+  }
+  .hero-stat:hover { background: rgba(255,255,255,0.08); }
+  .hero-stat .rank {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: rgba(255,255,255,0.35);
+    letter-spacing: 0.1em;
+    margin-bottom: 6px;
+  }
+  .hero-stat .name {
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+  .hero-stat .tag {
+    font-size: 11px;
+    color: rgba(255,255,255,0.45);
+  }
+  .hero-deco {
+    position: absolute;
+    right: -80px; top: -80px;
+    width: 480px; height: 480px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(244,162,97,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  /* ── NAV ── */
+  .sticky-nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(245,242,235,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+  }
+  .nav-inner a {
+    font-family: 'DM Mono', monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.06em;
+    color: var(--ink3);
+    text-decoration: none;
+    padding: 14px 18px;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .nav-inner a:hover { color: var(--ink); border-bottom-color: var(--accent); }
+
+  /* ── SECTIONS ── */
+  .section-gap { padding: 72px 0; }
+  .section-gap + .section-gap { border-top: 1px solid var(--border2); }
+
+  /* ── EXEC SUMMARY ── */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 40px;
+  }
+  .summary-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 28px 32px;
+  }
+  .summary-card.highlight {
+    background: var(--c1);
+    border-color: var(--c1);
+    color: #fff;
+    grid-column: 1 / -1;
+  }
+  .summary-card.highlight h3 { color: #f4a261; }
+  .summary-card h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink3);
+    margin-bottom: 14px;
+  }
+  .summary-card p { font-size: 14.5px; line-height: 1.7; color: inherit; }
+  .summary-card.highlight p { color: rgba(255,255,255,0.75); }
+
+  /* ranking list */
+  .rank-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .rank-list li {
+    display: flex; align-items: center; gap: 14px;
+    font-size: 14.5px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .rank-list li:last-child { border-bottom: none; }
+  .rank-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: #f4a261;
+    width: 20px;
+    flex-shrink: 0;
+  }
+  .rank-name { font-weight: 500; color: #fff; }
+  .rank-desc { color: rgba(255,255,255,0.5); font-size: 13px; margin-left: auto; }
+
+  /* ── SECTION TITLES ── */
+  .section-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    color: var(--ink);
+  }
+  .section-subtitle {
+    font-size: 16px;
+    color: var(--ink3);
+    max-width: 540px;
+    line-height: 1.65;
+    font-weight: 300;
+  }
+
+  /* ── PRODUCT CARD ── */
+  .product { margin-top: 64px; }
+  .product:first-child { margin-top: 40px; }
+
+  .product-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 32px 36px;
+    border-radius: 4px 4px 0 0;
+    border: 1px solid var(--border);
+    border-bottom: none;
+    position: relative;
+  }
+  .product-num {
+    font-family: 'DM Mono', monospace;
+    font-size: 56px;
+    font-weight: 500;
+    line-height: 1;
+    opacity: 0.12;
+    position: absolute;
+    right: 28px;
+    top: 20px;
+  }
+  .product-icon {
+    width: 48px; height: 48px;
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+  .product-meta { flex: 1; }
+  .product-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 2px;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+  .product-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 8px;
+  }
+  .product-def {
+    font-size: 14.5px;
+    color: var(--ink3);
+    font-weight: 300;
+  }
+
+  .product-body {
+    border: 1px solid var(--border);
+    border-radius: 0 0 4px 4px;
+    overflow: hidden;
+  }
+
+  .info-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-bottom: 1px solid var(--border2);
+  }
+  .info-row:last-child { border-bottom: none; }
+
+  .info-cell {
+    padding: 22px 28px;
+    border-right: 1px solid var(--border2);
+  }
+  .info-cell:last-child { border-right: none; }
+  .info-cell.full { grid-column: 1 / -1; }
+  .info-cell.half { grid-column: span 1; }
+
+  .info-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink3);
+    margin-bottom: 10px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .info-label::before {
+    content: '';
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: currentColor;
+    flex-shrink: 0;
+  }
+
+  .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pill {
+    font-size: 12.5px;
+    padding: 4px 10px;
+    border-radius: 2px;
+    background: var(--bg2);
+    color: var(--ink2);
+    font-family: 'DM Mono', monospace;
+  }
+  .pill.tech { background: var(--bg3); }
+
+  .pro-list, .con-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .pro-list li, .con-list li {
+    font-size: 14px;
+    padding-left: 18px;
+    position: relative;
+    color: var(--ink2);
+    line-height: 1.55;
+  }
+  .pro-list li::before {
+    content: '+';
+    position: absolute; left: 0;
+    color: #2d6a4f;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .con-list li::before {
+    content: '−';
+    position: absolute; left: 0;
+    color: #c1121f;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  .revenue-box {
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .revenue-amount {
+    font-family: 'Syne', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .revenue-note { font-size: 13px; color: var(--ink3); font-weight: 300; }
+
+  .demand-bar {
+    display: flex; align-items: center; gap: 10px; margin-top: 6px;
+  }
+  .bar-track {
+    flex: 1; height: 6px;
+    background: var(--bg3);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .bar-fill { height: 100%; border-radius: 3px; }
+  .demand-label { font-size: 13px; color: var(--ink2); font-weight: 500; min-width: 90px; }
+
+  .how-steps { display: flex; flex-direction: column; gap: 0; }
+  .step {
+    display: flex; gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border2);
+  }
+  .step:last-child { border-bottom: none; }
+  .step-n {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--ink3);
+    min-width: 20px;
+    padding-top: 2px;
+  }
+  .step-text { font-size: 14px; color: var(--ink2); line-height: 1.55; }
+
+  /* ── COLOR THEMES PER PRODUCT ── */
+  .p1 .product-header { background: var(--c1l); }
+  .p1 .product-icon { background: var(--c1); }
+  .p1 .product-tag { background: var(--c1); color: #fff; }
+  .p1 .product-title { color: var(--c1); }
+
+  .p2 .product-header { background: var(--c2l); }
+  .p2 .product-icon { background: var(--c2); }
+  .p2 .product-tag { background: var(--c2); color: #fff; }
+  .p2 .product-title { color: var(--c2); }
+
+  .p3 .product-header { background: var(--c3l); }
+  .p3 .product-icon { background: var(--c3); }
+  .p3 .product-tag { background: var(--c3); color: #fff; }
+  .p3 .product-title { color: var(--c3); }
+
+  .p4 .product-header { background: var(--c4l); }
+  .p4 .product-icon { background: var(--c4); }
+  .p4 .product-tag { background: var(--c4); color: #fff; }
+  .p4 .product-title { color: var(--c4); }
+
+  .p5 .product-header { background: var(--c5l); }
+  .p5 .product-icon { background: var(--c5); }
+  .p5 .product-tag { background: var(--c5); color: #fff; }
+  .p5 .product-title { color: var(--c5); }
+
+  /* ── COMPARISON TABLE ── */
+  .compare-table-wrap { overflow-x: auto; margin-top: 40px; }
+  table { width: 100%; border-collapse: collapse; }
+  thead th {
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ink3);
+    padding: 12px 18px;
+    text-align: left;
+    border-bottom: 2px solid var(--border);
+    background: var(--bg2);
+    white-space: nowrap;
+  }
+  tbody tr { border-bottom: 1px solid var(--border2); transition: background 0.15s; }
+  tbody tr:hover { background: var(--white); }
+  tbody td {
+    padding: 14px 18px;
+    font-size: 13.5px;
+    color: var(--ink2);
+    vertical-align: middle;
+  }
+  tbody td:first-child { font-weight: 500; color: var(--ink); }
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-family: 'DM Mono', monospace;
+    padding: 3px 8px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+  .badge.high { background: #d4edda; color: #155724; }
+  .badge.med { background: #fff3cd; color: #856404; }
+  .badge.low { background: #f8d7da; color: #721c24; }
+  .badge.best { background: var(--c1); color: #fff; }
+
+  /* ── HOW TO SELL SECTION ── */
+  .sell-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-top: 40px;
+  }
+  .sell-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 22px 22px 18px;
+  }
+  .sell-card h4 {
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--ink);
+  }
+  .sell-card ul { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+  .sell-card ul li {
+    font-size: 12.5px;
+    color: var(--ink3);
+    padding-left: 12px;
+    position: relative;
+  }
+  .sell-card ul li::before {
+    content: '→';
+    position: absolute; left: 0;
+    color: var(--accent);
+    font-size: 11px;
+  }
+
+  /* ── RECOMMENDATION BANNER ── */
+  .rec-banner {
+    background: var(--c1);
+    border-radius: 4px;
+    padding: 40px 44px;
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 32px;
+    align-items: center;
+  }
+  .rec-banner h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 10px;
+  }
+  .rec-banner p { font-size: 14.5px; color: rgba(255,255,255,0.6); line-height: 1.65; font-weight: 300; }
+  .rec-chip {
+    background: #f4a261;
+    color: var(--c1);
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 10px 20px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  /* ── FOOTER ── */
+  .doc-footer {
+    border-top: 1px solid var(--border);
+    padding: 32px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--ink3);
+    letter-spacing: 0.06em;
+  }
+
+  /* ── PRINT ── */
+  @media print {
+    .sticky-nav { display: none; }
+    body { background: #fff; }
+    .hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+
+  @media (max-width: 700px) {
+    .hero-grid { grid-template-columns: 1fr 1fr; }
+    .info-row { grid-template-columns: 1fr; }
+    .info-cell { border-right: none; border-bottom: 1px solid var(--border2); }
+    .summary-grid { grid-template-columns: 1fr; }
+    .rec-banner { grid-template-columns: 1fr; }
+    .page { padding: 0 18px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-deco"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">Digital Product Strategy · 2026 Edition</div>
+    <h1>Five Products.<br>One <span>Revenue</span> Playbook.</h1>
+    <p>A complete build-and-sell guide for the five highest-opportunity digital product categories in 2026 — from AI SaaS to e-books.</p>
+    <div class="hero-grid">
+      <div class="hero-stat">
+        <div class="rank">Rank 01</div>
+        <div class="name">AI SaaS</div>
+        <div class="tag">Highest Potential</div>
+      </div>
+      <div class="hero-stat">
+        <div class="rank">Rank 02</div>
+        <div class="name">Browser Ext.</div>
+        <div class="tag">Best Balance</div>
+      </div>
+      <div class="hero-stat">
+        <div class="rank">Rank 03</div>
+        <div class="name">AI Workflows</div>
+        <div class="tag">Fastest Sales</div>
+      </div>
+      <div class="hero-stat">
+        <div class="rank">Rank 04</div>
+        <div class="name">Notion Templates</div>
+        <div class="tag">Easy Entry</div>
+      </div>
+      <div class="hero-stat">
+        <div class="rank">Rank 05</div>
+        <div class="name">E-books / PDFs</div>
+        <div class="tag">Lowest Barrier</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- STICKY NAV -->
+<nav class="sticky-nav">
+  <div class="nav-inner">
+    <a href="#summary">Summary</a>
+    <a href="#ai-saas">AI SaaS</a>
+    <a href="#browser-ext">Browser Ext.</a>
+    <a href="#ai-workflows">AI Workflows</a>
+    <a href="#notion">Notion Templates</a>
+    <a href="#ebooks">E-books</a>
+    <a href="#compare">Compare</a>
+    <a href="#where-to-sell">Where to Sell</a>
+  </div>
+</nav>
+
+<!-- EXEC SUMMARY -->
+<section id="summary">
+  <div class="page section-gap">
+    <div class="section-label">Executive Summary</div>
+    <div class="section-title">The 2026 Digital<br>Product Landscape</div>
+    <p class="section-subtitle">AI adoption has reshaped what's possible for solo founders and small teams. Here's where the real opportunity sits.</p>
+
+    <div class="summary-grid">
+      <div class="summary-card highlight">
+        <h3>Final Rankings — 2026</h3>
+        <ul class="rank-list">
+          <li><span class="rank-num">01</span><span class="rank-name">AI SaaS</span><span class="rank-desc">Best long-term opportunity</span></li>
+          <li><span class="rank-num">02</span><span class="rank-name">Browser Extensions</span><span class="rank-desc">Excellent effort-to-revenue ratio</span></li>
+          <li><span class="rank-num">03</span><span class="rank-name">AI Workflow Packs</span><span class="rank-desc">Fastest route to first sale</span></li>
+          <li><span class="rank-num">04</span><span class="rank-name">Notion Templates</span><span class="rank-desc">Easy no-code entry point</span></li>
+          <li><span class="rank-num">05</span><span class="rank-name">E-books & PDFs</span><span class="rank-desc">Lowest barrier, lower upside</span></li>
+        </ul>
+      </div>
+      <div class="summary-card">
+        <h3>Solo Founder Recommendation</h3>
+        <p>Build a niche <strong>AI SaaS</strong> focused on careers, business productivity, or workflow automation. The recurring revenue model and compounding growth make it the strongest long-term bet for a single builder.</p>
+      </div>
+      <div class="summary-card">
+        <h3>Why This Guide Exists</h3>
+        <p>Most "build digital products" guides give you generic advice. This one gives you the technology stack, the sales channels, the revenue model, and the trade-offs — for each of the five biggest categories right now.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PRODUCT 1 — AI SaaS
+══════════════════════════════════════════ -->
+<section id="ai-saas">
+  <div class="page section-gap">
+    <div class="section-label">Product Category 01</div>
+
+    <div class="product p1">
+      <div class="product-header">
+        <div class="product-icon">🤖</div>
+        <div class="product-meta">
+          <span class="product-tag">Highest Potential</span>
+          <div class="product-title">AI SaaS</div>
+          <div class="product-def">Software-as-a-Service delivered online, powered by AI — accessed via subscription, solving specific recurring problems for users.</div>
+        </div>
+        <div class="product-num">01</div>
+      </div>
+
+      <div class="product-body">
+        <!-- Row 1: Demand + Revenue -->
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Market Demand</div>
+            <div class="demand-bar">
+              <div class="bar-track"><div class="bar-fill" style="width:95%;background:var(--c1);"></div></div>
+              <span class="demand-label">Extremely High</span>
+            </div>
+            <p style="font-size:13px;color:var(--ink3);margin-top:8px;font-weight:300;">Businesses and individuals continue adopting AI tools that save time and improve productivity. Demand is accelerating, not slowing.</p>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Revenue Potential</div>
+            <div class="revenue-box">
+              <div class="revenue-amount">$10 – $100+/mo</div>
+              <div class="revenue-note">Per customer, recurring subscription</div>
+              <div class="revenue-note" style="margin-top:4px;">100 customers @ $30/mo = $3,000 MRR</div>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Examples</div>
+            <div class="tag-list">
+              <span class="pill">Resume Analyzer</span>
+              <span class="pill">Interview Coach</span>
+              <span class="pill">Content Generator</span>
+              <span class="pill">Research Assistant</span>
+              <span class="pill">SEO Copilot</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Pros / Cons -->
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Advantages</div>
+            <ul class="pro-list">
+              <li>Recurring monthly revenue — predictable income</li>
+              <li>Global audience from day one</li>
+              <li>High business valuation potential</li>
+              <li>Infinitely scalable — no per-unit cost</li>
+            </ul>
+          </div>
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Disadvantages</div>
+            <ul class="con-list">
+              <li>Requires ongoing maintenance and updates</li>
+              <li>Customer support responsibilities as you scale</li>
+              <li>Competition is increasing in popular niches</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Row 3: How to Build -->
+        <div class="info-row">
+          <div class="info-cell full">
+            <div class="info-label">How to Build</div>
+            <div class="how-steps">
+              <div class="step"><span class="step-n">01</span><span class="step-text">Identify a specific pain point with clear, measurable value</span></div>
+              <div class="step"><span class="step-n">02</span><span class="step-text">Create a simple MVP — focus on the core function, nothing else</span></div>
+              <div class="step"><span class="step-n">03</span><span class="step-text">Integrate AI via APIs (OpenAI, Anthropic, etc.) for intelligence layer</span></div>
+              <div class="step"><span class="step-n">04</span><span class="step-text">Add payment with Stripe or Razorpay for subscriptions</span></div>
+              <div class="step"><span class="step-n">05</span><span class="step-text">Launch on Product Hunt + LinkedIn, gather feedback, iterate fast</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 4: Tech + Where to Sell -->
+        <div class="info-row">
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Technology Stack</div>
+            <div class="tag-list">
+              <span class="pill tech">React / Next.js</span>
+              <span class="pill tech">Node.js / Python</span>
+              <span class="pill tech">PostgreSQL / MongoDB</span>
+              <span class="pill tech">OpenAI / Anthropic API</span>
+              <span class="pill tech">Stripe / Razorpay</span>
+              <span class="pill tech">Vercel / Railway</span>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Where to Sell</div>
+            <div class="tag-list">
+              <span class="pill">Own website</span>
+              <span class="pill">Product Hunt</span>
+              <span class="pill">LinkedIn</span>
+              <span class="pill">Reddit communities</span>
+              <span class="pill">SEO / organic</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PRODUCT 2 — BROWSER EXTENSIONS
+══════════════════════════════════════════ -->
+<section id="browser-ext">
+  <div class="page section-gap">
+    <div class="section-label">Product Category 02</div>
+
+    <div class="product p2">
+      <div class="product-header">
+        <div class="product-icon">🧩</div>
+        <div class="product-meta">
+          <span class="product-tag">Excellent Balance</span>
+          <div class="product-title">Browser Extensions</div>
+          <div class="product-def">Small tools that run inside web browsers, enhancing existing platforms or adding new functionality — distributed through browser stores.</div>
+        </div>
+        <div class="product-num">02</div>
+      </div>
+
+      <div class="product-body">
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Market Demand</div>
+            <div class="demand-bar">
+              <div class="bar-track"><div class="bar-fill" style="width:80%;background:var(--c2);"></div></div>
+              <span class="demand-label">Strong & Growing</span>
+            </div>
+            <p style="font-size:13px;color:var(--ink3);margin-top:8px;font-weight:300;">Millions of users install extensions daily. The barrier to try is near-zero — free tier with optional subscription upgrade is a proven model.</p>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Revenue Potential</div>
+            <div class="revenue-box">
+              <div class="revenue-amount">$5 – $50/mo</div>
+              <div class="revenue-note">Freemium or subscription model</div>
+              <div class="revenue-note" style="margin-top:4px;">High install volume = strong conversion funnel</div>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Examples</div>
+            <div class="tag-list">
+              <span class="pill">LinkedIn Helper</span>
+              <span class="pill">Job Tracker</span>
+              <span class="pill">AI Writing Assistant</span>
+              <span class="pill">Tab Manager</span>
+              <span class="pill">Grammar Checker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Advantages</div>
+            <ul class="pro-list">
+              <li>Easier to build than a full SaaS product</li>
+              <li>Low infrastructure costs — runs in the browser</li>
+              <li>Easy distribution via Chrome & Firefox stores</li>
+              <li>Built-in audience of billions of browser users</li>
+            </ul>
+          </div>
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Disadvantages</div>
+            <ul class="con-list">
+              <li>Platform policy changes can break or remove your extension overnight</li>
+              <li>Limited functionality compared to full SaaS</li>
+              <li>Chrome Web Store review process can be slow</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell full">
+            <div class="info-label">How to Build</div>
+            <div class="how-steps">
+              <div class="step"><span class="step-n">01</span><span class="step-text">Define one focused action the extension does (e.g., summarize this page, track this job)</span></div>
+              <div class="step"><span class="step-n">02</span><span class="step-text">Build with Manifest V3 — Chrome's current extension standard</span></div>
+              <div class="step"><span class="step-n">03</span><span class="step-text">Add a popup UI with React or vanilla JS for settings/controls</span></div>
+              <div class="step"><span class="step-n">04</span><span class="step-text">Publish free to Chrome Web Store, add premium features behind a paywall</span></div>
+              <div class="step"><span class="step-n">05</span><span class="step-text">Cross-publish to Firefox, Edge, and Brave with minimal changes</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Technology Stack</div>
+            <div class="tag-list">
+              <span class="pill tech">JavaScript / TypeScript</span>
+              <span class="pill tech">React (popup UI)</span>
+              <span class="pill tech">Chrome Extension APIs</span>
+              <span class="pill tech">Manifest V3</span>
+              <span class="pill tech">Stripe (for upgrades)</span>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Where to Sell</div>
+            <div class="tag-list">
+              <span class="pill">Chrome Web Store</span>
+              <span class="pill">Firefox Add-ons</span>
+              <span class="pill">Own landing page</span>
+              <span class="pill">ProductHunt</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PRODUCT 3 — AI WORKFLOW PACKS
+══════════════════════════════════════════ -->
+<section id="ai-workflows">
+  <div class="page section-gap">
+    <div class="section-label">Product Category 03</div>
+
+    <div class="product p3">
+      <div class="product-header">
+        <div class="product-icon">⚡</div>
+        <div class="product-meta">
+          <span class="product-tag">Fastest to First Sale</span>
+          <div class="product-title">AI Workflow & Automation Packs</div>
+          <div class="product-def">Ready-made automation systems that connect AI tools to existing business processes — packaged and sold as templates or consulting bundles.</div>
+        </div>
+        <div class="product-num">03</div>
+      </div>
+
+      <div class="product-body">
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Market Demand</div>
+            <div class="demand-bar">
+              <div class="bar-track"><div class="bar-fill" style="width:85%;background:var(--c3);"></div></div>
+              <span class="demand-label">Very High (B2B)</span>
+            </div>
+            <p style="font-size:13px;color:var(--ink3);margin-top:8px;font-weight:300;">Businesses desperately want AI-powered workflows but lack the expertise to build them. You build once, sell many times.</p>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Revenue Potential</div>
+            <div class="revenue-box">
+              <div class="revenue-amount">$97 – $997+</div>
+              <div class="revenue-note">One-time purchase or consulting packages</div>
+              <div class="revenue-note" style="margin-top:4px;">Can bundle into retainer consulting for recurring income</div>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Examples</div>
+            <div class="tag-list">
+              <span class="pill">Sales Outreach System</span>
+              <span class="pill">Recruitment Automation</span>
+              <span class="pill">Content Creation Pipeline</span>
+              <span class="pill">Lead Enrichment Flow</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Advantages</div>
+            <ul class="pro-list">
+              <li>Fast to create — often under a week</li>
+              <li>Low maintenance — no servers or code to maintain</li>
+              <li>Can be sold repeatedly to different buyers</li>
+              <li>High perceived value for business buyers</li>
+            </ul>
+          </div>
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Disadvantages</div>
+            <ul class="con-list">
+              <li>Easier for competitors to copy once published</li>
+              <li>Requires excellent documentation for buyers to implement</li>
+              <li>Revenue is lumpy (project-based), not recurring by default</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell full">
+            <div class="info-label">How to Build</div>
+            <div class="how-steps">
+              <div class="step"><span class="step-n">01</span><span class="step-text">Identify a repetitive business task that takes hours per week (outreach, content, research)</span></div>
+              <div class="step"><span class="step-n">02</span><span class="step-text">Build the automation in Make, n8n, or Zapier connecting AI + data sources</span></div>
+              <div class="step"><span class="step-n">03</span><span class="step-text">Document every step with screenshots and a setup video</span></div>
+              <div class="step"><span class="step-n">04</span><span class="step-text">Create a clear "before and after" story — hours saved is the selling point</span></div>
+              <div class="step"><span class="step-n">05</span><span class="step-text">Sell on Gumroad with LinkedIn content driving traffic</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Technology Stack</div>
+            <div class="tag-list">
+              <span class="pill tech">Make (Integromat)</span>
+              <span class="pill tech">n8n</span>
+              <span class="pill tech">Zapier</span>
+              <span class="pill tech">OpenAI / Claude API</span>
+              <span class="pill tech">Airtable / Notion</span>
+              <span class="pill tech">Google Sheets</span>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Where to Sell</div>
+            <div class="tag-list">
+              <span class="pill">Gumroad</span>
+              <span class="pill">Personal website</span>
+              <span class="pill">LinkedIn</span>
+              <span class="pill">Twitter / X</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PRODUCT 4 — NOTION TEMPLATES
+══════════════════════════════════════════ -->
+<section id="notion">
+  <div class="page section-gap">
+    <div class="section-label">Product Category 04</div>
+
+    <div class="product p4">
+      <div class="product-header">
+        <div class="product-icon">📋</div>
+        <div class="product-meta">
+          <span class="product-tag">No-Code Entry Point</span>
+          <div class="product-title">Notion & Productivity Templates</div>
+          <div class="product-def">Pre-built productivity systems inside Notion or similar tools — purchased once and duplicated by buyers into their own workspace.</div>
+        </div>
+        <div class="product-num">04</div>
+      </div>
+
+      <div class="product-body">
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Market Demand</div>
+            <div class="demand-bar">
+              <div class="bar-track"><div class="bar-fill" style="width:65%;background:var(--c4);"></div></div>
+              <span class="demand-label">Moderate–High</span>
+            </div>
+            <p style="font-size:13px;color:var(--ink3);margin-top:8px;font-weight:300;">Notion has millions of active users. The marketplace is established and buyers trust template products — but competition is intense.</p>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Revenue Potential</div>
+            <div class="revenue-box">
+              <div class="revenue-amount">$5 – $100+</div>
+              <div class="revenue-note">Per template, one-time purchase</div>
+              <div class="revenue-note" style="margin-top:4px;">Volume game — bundle templates for higher AOV</div>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Examples</div>
+            <div class="tag-list">
+              <span class="pill">Student Planner</span>
+              <span class="pill">Finance Tracker</span>
+              <span class="pill">Job Application Tracker</span>
+              <span class="pill">Second Brain System</span>
+              <span class="pill">Project OS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Advantages</div>
+            <ul class="pro-list">
+              <li>Fastest to create — can ship in a day</li>
+              <li>Zero coding required</li>
+              <li>Global marketplace with built-in buyers</li>
+              <li>Passive income once listed</li>
+            </ul>
+          </div>
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Disadvantages</div>
+            <ul class="con-list">
+              <li>High competition — thousands of templates already exist</li>
+              <li>Lower selling prices due to market saturation</li>
+              <li>Requires strong design and visual differentiation to stand out</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell full">
+            <div class="info-label">How to Build</div>
+            <div class="how-steps">
+              <div class="step"><span class="step-n">01</span><span class="step-text">Pick a specific audience and problem (e.g., freelancer invoicing, student exam prep)</span></div>
+              <div class="step"><span class="step-n">02</span><span class="step-text">Build the template in Notion with clean design, databases, and example content filled in</span></div>
+              <div class="step"><span class="step-n">03</span><span class="step-text">Create a polished cover image using Canva that shows the template in action</span></div>
+              <div class="step"><span class="step-n">04</span><span class="step-text">Write clear setup instructions and record a 2-minute walkthrough video</span></div>
+              <div class="step"><span class="step-n">05</span><span class="step-text">List on Notion marketplace + Gumroad + Etsy with keyword-optimized titles</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Technology Stack</div>
+            <div class="tag-list">
+              <span class="pill tech">Notion</span>
+              <span class="pill tech">Canva (cover design)</span>
+              <span class="pill tech">Loom (walkthrough video)</span>
+              <span class="pill tech">Gumroad (payment)</span>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Where to Sell</div>
+            <div class="tag-list">
+              <span class="pill">Notion Marketplace</span>
+              <span class="pill">Gumroad</span>
+              <span class="pill">Etsy</span>
+              <span class="pill">Own website</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PRODUCT 5 — EBOOKS & PDFs
+══════════════════════════════════════════ -->
+<section id="ebooks">
+  <div class="page section-gap">
+    <div class="section-label">Product Category 05</div>
+
+    <div class="product p5">
+      <div class="product-header">
+        <div class="product-icon">📖</div>
+        <div class="product-meta">
+          <span class="product-tag">Lowest Barrier to Entry</span>
+          <div class="product-title">E-books & PDF Products</div>
+          <div class="product-def">Downloadable educational content — guides, tutorials, playbooks — that buyers purchase once and consume at their own pace.</div>
+        </div>
+        <div class="product-num">05</div>
+      </div>
+
+      <div class="product-body">
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Market Demand</div>
+            <div class="demand-bar">
+              <div class="bar-track"><div class="bar-fill" style="width:55%;background:var(--c5);"></div></div>
+              <span class="demand-label">Stable, Competitive</span>
+            </div>
+            <p style="font-size:13px;color:var(--ink3);margin-top:8px;font-weight:300;">Evergreen demand for useful knowledge. The challenge is discovery — the market is crowded and standing out requires a strong niche and personal brand.</p>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Revenue Potential</div>
+            <div class="revenue-box">
+              <div class="revenue-amount">$7 – $49</div>
+              <div class="revenue-note">One-time purchase, per download</div>
+              <div class="revenue-note" style="margin-top:4px;">Can bundle into courses or paid communities for upsell</div>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Examples</div>
+            <div class="tag-list">
+              <span class="pill">Career Guides</span>
+              <span class="pill">Investment Guides</span>
+              <span class="pill">Technical Tutorials</span>
+              <span class="pill">Freelance Playbooks</span>
+              <span class="pill">Starter Kits</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell">
+            <div class="info-label">Advantages</div>
+            <ul class="pro-list">
+              <li>Easiest to create — just writing and design</li>
+              <li>Zero maintenance — ship it and forget it</li>
+              <li>No coding required whatsoever</li>
+              <li>Good for building audience and credibility</li>
+            </ul>
+          </div>
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Disadvantages</div>
+            <ul class="con-list">
+              <li>Very hard to stand out in a saturated market</li>
+              <li>Content can be easily copied or pirated</li>
+              <li>No recurring revenue — every sale starts from zero</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell full">
+            <div class="info-label">How to Build</div>
+            <div class="how-steps">
+              <div class="step"><span class="step-n">01</span><span class="step-text">Pick a narrow topic where you have genuine knowledge or can do deep research</span></div>
+              <div class="step"><span class="step-n">02</span><span class="step-text">Write the content in Google Docs or Notion — aim for practical, actionable content over length</span></div>
+              <div class="step"><span class="step-n">03</span><span class="step-text">Design a professional layout in Canva using a book template — cover image is critical</span></div>
+              <div class="step"><span class="step-n">04</span><span class="step-text">Export as PDF, add a compelling title and clear value proposition</span></div>
+              <div class="step"><span class="step-n">05</span><span class="step-text">List on Gumroad + Amazon KDP for maximum distribution, price test at $9–$29</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-cell" style="grid-column: span 2;">
+            <div class="info-label">Technology Stack</div>
+            <div class="tag-list">
+              <span class="pill tech">Google Docs / Notion</span>
+              <span class="pill tech">Canva (design & layout)</span>
+              <span class="pill tech">Adobe Acrobat (PDF polish)</span>
+              <span class="pill tech">Gumroad / Payhip</span>
+            </div>
+          </div>
+          <div class="info-cell">
+            <div class="info-label">Where to Sell</div>
+            <div class="tag-list">
+              <span class="pill">Amazon Kindle</span>
+              <span class="pill">Gumroad</span>
+              <span class="pill">Payhip</span>
+              <span class="pill">Personal website</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     COMPARISON TABLE
+══════════════════════════════════════════ -->
+<section id="compare">
+  <div class="page section-gap">
+    <div class="section-label">Side-by-Side Comparison</div>
+    <div class="section-title">All 5 Products at a Glance</div>
+
+    <div class="compare-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Demand</th>
+            <th>Revenue Model</th>
+            <th>Revenue Range</th>
+            <th>Coding Required</th>
+            <th>Time to Ship</th>
+            <th>Maintenance</th>
+            <th>Overall Rank</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>🤖 AI SaaS</td>
+            <td><span class="badge high">Extremely High</span></td>
+            <td>Monthly Subscription</td>
+            <td>$10–$100+/mo</td>
+            <td><span class="badge low">Yes — Advanced</span></td>
+            <td>4–12 weeks</td>
+            <td><span class="badge low">High (ongoing)</span></td>
+            <td><span class="badge best">#1 Best</span></td>
+          </tr>
+          <tr>
+            <td>🧩 Browser Extension</td>
+            <td><span class="badge high">Strong</span></td>
+            <td>Freemium / Subscription</td>
+            <td>$5–$50/mo</td>
+            <td><span class="badge med">Yes — Moderate</span></td>
+            <td>2–6 weeks</td>
+            <td><span class="badge med">Medium</span></td>
+            <td><span class="badge high">#2</span></td>
+          </tr>
+          <tr>
+            <td>⚡ AI Workflow Packs</td>
+            <td><span class="badge high">Very High (B2B)</span></td>
+            <td>One-time / Consulting</td>
+            <td>$97–$997+</td>
+            <td><span class="badge med">No-code tools</span></td>
+            <td>3–7 days</td>
+            <td><span class="badge high">Low</span></td>
+            <td><span class="badge high">#3</span></td>
+          </tr>
+          <tr>
+            <td>📋 Notion Templates</td>
+            <td><span class="badge med">Moderate–High</span></td>
+            <td>One-time Purchase</td>
+            <td>$5–$100+</td>
+            <td><span class="badge high">None</span></td>
+            <td>1–3 days</td>
+            <td><span class="badge high">Very Low</span></td>
+            <td><span class="badge med">#4</span></td>
+          </tr>
+          <tr>
+            <td>📖 E-books / PDFs</td>
+            <td><span class="badge med">Stable</span></td>
+            <td>One-time Purchase</td>
+            <td>$7–$49</td>
+            <td><span class="badge high">None</span></td>
+            <td>1–5 days</td>
+            <td><span class="badge high">None</span></td>
+            <td><span class="badge med">#5</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     WHERE TO SELL
+══════════════════════════════════════════ -->
+<section id="where-to-sell">
+  <div class="page section-gap">
+    <div class="section-label">Sales Channels</div>
+    <div class="section-title">Where to Sell</div>
+    <p class="section-subtitle">Each platform attracts a different buyer type. Match your product to the right channel for maximum conversion.</p>
+
+    <div class="sell-grid">
+      <div class="sell-card">
+        <h4>🛒 Gumroad</h4>
+        <ul>
+          <li>AI Workflow Packs</li>
+          <li>Notion Templates</li>
+          <li>E-books & PDFs</li>
+          <li>Simple digital tools</li>
+        </ul>
+      </div>
+      <div class="sell-card">
+        <h4>🚀 Product Hunt</h4>
+        <ul>
+          <li>AI SaaS launches</li>
+          <li>Browser Extensions</li>
+          <li>Developer tools</li>
+          <li>New productivity apps</li>
+        </ul>
+      </div>
+      <div class="sell-card">
+        <h4>💼 LinkedIn</h4>
+        <ul>
+          <li>AI Workflow Packs (B2B)</li>
+          <li>Business-focused SaaS</li>
+          <li>Professional guides</li>
+          <li>Consulting packages</li>
+        </ul>
+      </div>
+      <div class="sell-card">
+        <h4>🌐 Chrome Web Store</h4>
+        <ul>
+          <li>Browser Extensions</li>
+          <li>Productivity tools</li>
+          <li>AI-powered helpers</li>
+        </ul>
+      </div>
+      <div class="sell-card">
+        <h4>📚 Amazon KDP</h4>
+        <ul>
+          <li>E-books</li>
+          <li>Technical guides</li>
+          <li>Reference manuals</li>
+        </ul>
+      </div>
+      <div class="sell-card">
+        <h4>🎨 Etsy / Notion</h4>
+        <ul>
+          <li>Notion Templates</li>
+          <li>Productivity planners</li>
+          <li>Life & student tools</li>
+        </ul>
+      </div>
+      <div class="sell-card">
+        <h4>🌍 Own Website</h4>
+        <ul>
+          <li>All product types</li>
+          <li>Best for SaaS subscriptions</li>
+          <li>SEO-driven long term</li>
+          <li>Full control over brand</li>
+        </ul>
+      </div>
+      <div class="sell-card">
+        <h4>💬 Reddit / Communities</h4>
+        <ul>
+          <li>AI tools (r/SideProject)</li>
+          <li>Notion (r/Notion)</li>
+          <li>Startup communities</li>
+          <li>Niche subreddits</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- RECOMMENDATION BANNER -->
+    <div class="rec-banner">
+      <div>
+        <h3>Solo Founder Recommendation for 2026</h3>
+        <p>Start with an AI Workflow Pack to make your first sales this week (fast to build, no code). Use the profit and proof to fund building a niche AI SaaS in the same category. Run the e-book or Notion template as a top-of-funnel lead magnet — free or cheap — to grow your audience simultaneously.</p>
+      </div>
+      <div class="rec-chip">Start with #3 → Build #1</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="page">
+    <div class="doc-footer">
+      <span>Digital Product Opportunities in 2026 — Complete Guide</span>
+      <span>Version 1.0 · Compiled June 2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
